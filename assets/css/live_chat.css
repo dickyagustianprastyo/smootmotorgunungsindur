@@ -1,0 +1,193 @@
+/* ============================================================
+   STYLE LIVE CHAT SMOOT MOTOR (DARK / GLASSMORPHISM THEME)
+   File: assets/css/style-chat.css
+   ============================================================ */
+
+.chat-main-wrapper {
+    display: block !important;
+    width: 100% !important;
+    padding: 10px 0 !important;
+}
+
+/* ================= LIVE CHAT CONTAINER ================= */
+.chat-section {
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 28px;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(2px);
+    border-radius: 14px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #fff;
+}
+
+/* ================= JUDUL HALAMAN ================= */
+.chat-section h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    text-align: center;
+    margin: 0 auto 30px auto;
+    padding: 10px 28px;
+    border-radius: 15px;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+    background: #14b8a548;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.chat-section p {
+    text-align: center !important;
+    font-size: 15px !important;
+    color: #cccccc !important;
+    margin-bottom: 25px !important;
+}
+
+/* ================= CONTAINER CHAT UTAMA ================= */
+.full-chat {
+    width: 100% !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4) !important;
+    background: rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Header Kotak Chat */
+.chat-header {
+    background: rgba(255, 255, 255, 0.08) !important;
+    padding: 14px 20px !important;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    color: #14b8a6 !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Area Chat Scrollable */
+.chat-page-box {
+    height: 420px !important;
+    padding: 20px !important;
+    overflow-y: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 14px !important;
+    box-sizing: border-box !important;
+}
+
+/* Styling Scrollbar */
+.chat-page-box::-webkit-scrollbar {
+    width: 6px;
+}
+.chat-page-box::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 4px;
+}
+
+/* ================= BUBBLE CHAT ================= */
+.chat-page-box .message {
+    max-width: 80% !important;
+    padding: 12px 18px !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    border-radius: 12px !important;
+    word-wrap: break-word !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2) !important;
+}
+
+/* Pesan dari User */
+.chat-page-box .message.user {
+    align-self: flex-end !important;
+    background: #0284c7 !important;
+    color: #ffffff !important;
+    font-weight: 500 !important;
+    border-bottom-right-radius: 2px !important;
+    margin-left: auto !important;
+}
+
+/* Pesan dari Bot / AI */
+.chat-page-box .message.bot {
+    align-self: flex-start !important;
+    background: rgba(255, 255, 255, 0.12) !important;
+    color: #f1f5f9 !important;
+    border: 1px solid rgba(255, 255, 255, 0.18) !important;
+    border-bottom-left-radius: 2px !important;
+    margin-right: auto !important;
+}
+
+.chat-page-box .message.bot strong {
+    color: #4ade80 !important;
+}
+
+/* ================= INPUT CHAT & BUTTON ================= */
+.chat-page-input {
+    display: flex !important;
+    padding: 15px 20px !important;
+    gap: 12px !important;
+    background: rgba(0, 0, 0, 0.5) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.15) !important;
+    box-sizing: border-box !important;
+}
+
+.chat-page-input input[type="text"] {
+    flex: 1 !important;
+    padding: 12px 16px !important;
+    font-size: 14px !important;
+    background: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    border-radius: 8px !important;
+    color: #ffffff !important;
+    outline: none !important;
+    transition: all 0.3s ease !important;
+    box-sizing: border-box !important;
+}
+
+.chat-page-input input[type="text"]::placeholder {
+    color: #a1a1aa !important;
+}
+
+.chat-page-input input[type="text"]:focus {
+    border-color: #14b8a6;
+    background: #14b8a548;
+    box-shadow: 0 0 8px rgba(74, 222, 128, 0.3) !important;
+}
+
+/* Tombol Kirim */
+.chat-page-input button {
+    padding: 12px 24px !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: #ffffff !important;
+    background: #14b8a548;
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    border-radius: 8px !important;
+    cursor: pointer !important;
+    backdrop-filter: blur(12px) !important;
+    transition: all 0.2s ease !important;
+    white-space: nowrap !important;
+}
+
+.chat-page-input button:hover {
+    background: #14b8a6;
+    border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.chat-page-input button:active {
+    transform: scale(0.96) !important;
+}
+
+/* Responsif Mobile */
+@media (max-width: 600px) {
+    .chat-section {
+        padding: 16px !important;
+        margin: 15px auto !important;
+    }
+    .chat-page-box {
+        height: 350px !important;
+    }
+    .chat-page-box .message {
+        max-width: 90% !important;
+    }
+}

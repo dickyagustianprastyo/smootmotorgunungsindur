@@ -1,0 +1,250 @@
+/* ==========================================
+   STYLE CETAK PEMBAYARAN / STRUK
+   File: assets/css/style-cetak.css
+   ========================================== */
+body {
+    background: url("../img/latarbelakang.png") no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    min-height: 100vh;
+}
+/* Outer Layout Container */
+.cetak-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 15px;
+    min-height: calc(100vh - 120px);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Main Struk Card */
+.cetak-container {
+    width: 100%;
+    max-width: 690px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    color: #333333;
+    border: 1px solid #e2e8f0;
+}
+
+/* Header Struk */
+.cetak-header {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.cetak-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+    color: #1a1a1a;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.cetak-subtitle {
+    font-size: 13px;
+    color: #666666;
+    margin: 4px 0 0 0;
+}
+
+/* Line Divider */
+.line {
+    border-bottom: 1px dashed #cccccc;
+    margin: 18px 0;
+}
+
+/* Informasi Pembayaran & Pelanggan */
+.cetak-pembayaran {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.info-row {
+    display: flex;
+    margin-bottom: 6px;
+}
+
+.info-row .label {
+    width: 110px;
+    font-weight: 600;
+    color: #555555;
+    flex-shrink: 0;
+}
+
+.info-row .value {
+    flex-grow: 1;
+    color: #222222;
+    word-break: break-word;
+}
+
+/* Status Badge */
+.badge-status {
+    display: inline-block;
+    background-color: #e3f2fd;
+    color: #0d47a1;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.cetak-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+/* Header Tabel */
+.cetak-table th {
+    padding: 10px 8px;
+    font-weight: 700;
+    color: #1a1a1a;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+/* Isi Baris Tabel */
+.cetak-table td {
+    padding: 12px 8px;
+    vertical-align: middle;
+    border-bottom: 1px solid #eeeeee;
+    color: #222222;
+}
+
+.cetak-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Helper Class Alignment (Rata Kiri, Tengah, Kanan) */
+.text-left {
+    text-align: left !important;
+}
+
+.text-center {
+    text-align: center !important;
+}
+
+.text-right {
+    text-align: right !important;
+}
+
+/* Ringkasan Total Pembayaran */
+.cetak-summary {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    color: #555555;
+}
+
+.summary-row.total-bayar {
+    font-size: 16px;
+    font-weight: 700;
+    color: #111111;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px dashed #cccccc;
+}
+
+/* Ucapan Terima Kasih */
+.thanks-text {
+    text-align: center;
+    font-size: 13px;
+    color: #666666;
+    font-style: italic;
+    margin: 15px 0 20px 0;
+}
+
+/* Tombol Akses */
+.action-btn-group {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.btn-cetak {
+    display: inline-block;
+    padding: 10px 24px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 10px;
+    cursor: pointer;
+    background: rgba(3, 172, 14, 0.12);
+    color: #000;
+    border: 1.5px solid #03ac0e;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 3px 10px rgba(3, 172, 14, 0.18);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+.btn-cetak:hover {
+    color: #ffffff;
+    background: linear-gradient(135deg, #03ac0e 0%, #028a0b 100%);
+    border-color: transparent;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(3, 172, 14, 0.45);
+}
+.btn-cetak:active {
+    transform: translateY(0) scale(0.98);
+    box-shadow: 0 3px 10px rgba(3, 172, 14, 0.25);
+}
+
+/* ==========================================
+   ATURAN KHUSUS CETAK (PRINT MEDIA)
+   ========================================== */
+@media print {
+    /* Sembunyikan elemen navigasi/web seperti header, footer, & tombol cetak */
+    header, 
+    footer, 
+    nav, 
+    .btn-cetak, 
+    .action-btn-group {
+        display: none !important;
+    }
+
+    body {
+        background-color: #ffffff !important;
+        margin: 0;
+        padding: 0;
+    }
+
+    .cetak-wrapper {
+        padding: 0;
+        background-color: transparent;
+        display: block;
+        min-height: auto;
+    }
+
+    .cetak-container {
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0;
+        max-width: 100% !important;
+        width: 100% !important;
+        border-radius: 0;
+    }
+
+    .line {
+        border-bottom: 1px solid #000000 !important;
+    }
+
+    .badge-status {
+        border: 1px solid #000000;
+        background-color: transparent !important;
+        color: #000000 !important;
+    }
+}
