@@ -5,7 +5,6 @@ if (!isset($_SESSION['admin'])) {
     exit;
 }
 
-// Mendapatkan nama file saat ini untuk kelas 'active' pada navigasi
 $current_page = basename($_SERVER['PHP_SELF']);
 ?>
 <!DOCTYPE html>
@@ -17,21 +16,30 @@ $current_page = basename($_SERVER['PHP_SELF']);
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/css/style_admin.css">
+    <link rel="stylesheet" href="assets/css/style_admin.css?v=<?= @filemtime(__DIR__ . '/../assets/css/style_admin.css') ?: time(); ?>">
 </head>
-<body>
+<body class="admin-dashboard-page lamp-blue">
+
+<div class="dashboard-ambient-glow"></div>
+
+<div class="dashboard-lamp-wrapper" id="dashboardLampControl" title="Tarik tali untuk ganti warna lampu">
+    <div class="lamp-wire"></div>
+    <div class="lamp-shade"></div>
+    <div class="lamp-bulb"></div>
+    <div class="pull-cord" id="dashboardPullCord">
+        <div class="cord-line"></div>
+        <div class="cord-knob"></div>
+    </div>
+    <span class="lamp-status" id="dashboardLampStatus">Biru Muda</span>
+</div>
 
 <div class="dashboard-wrapper">
-
-    <!-- SIDEBAR (KIRI) -->
     <aside class="dashboard-sidebar">
-        <!-- SEKSI 1: LOGO ADMIN -->
         <div class="dashboard-brand">
             <h2 class="dashboard-logo">Smoot Motor Gunung Sindur</h2>
-            <span class="dashboard-subtitle">HALLO, Admin</span>
+            <span class="dashboard-subtitle">HALLO, <?= htmlspecialchars($_SESSION['admin']['username'] ?? 'Admin', ENT_QUOTES, 'UTF-8'); ?></span>
         </div>
 
-        <!-- SEKSI 2: MENU NAVIGASI -->
         <nav class="dashboard-nav">
             <ul class="nav-list">
                 <li class="nav-item">

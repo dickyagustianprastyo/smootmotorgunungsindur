@@ -49,7 +49,7 @@ if ($user_id && $db_connection) {
     <!-- CSS Toko -->
     <link rel="stylesheet" href="/smootgunungsindur/storesmootgunungsindur/assets/css/style_login.css">
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 

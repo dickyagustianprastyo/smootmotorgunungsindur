@@ -143,8 +143,7 @@ $result = mysqli_query($conn, $query);
 
 <div class="checkout-container">
     <div class="checkout-header">
-        <h2><i class="fas fa-file-invoice-dollar"></i> Checkout Pengiriman & Pembayaran</h2>
-        <p>Lengkapi detail alamat pengiriman dan pilih metode pembayaran untuk menyelesaikan pesanan Smoot Motor Anda.</p>
+        <h2 class="page-title"><i class="fas fa-file-invoice-dollar"></i> Checkout Pengiriman & Pembayaran</h2>
     </div>
 
     <form action="proses_checkout.php" method="POST" class="checkout-grid-layout">
