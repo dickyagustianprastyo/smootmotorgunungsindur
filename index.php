@@ -12,14 +12,14 @@ $link_wa_smartbike = "https://wa.me/{$wa_admin}?text={$pesan_wa}";
 
   <!-- SECTION 1: HERO UTAMA (DESULTAN MAIN) -->
   <section class="hero-section hero-main-desultan">
-    <div class="hero-overlay"></div>
+    <div class="hero-overlay-dashboard"></div>
     
-    <div class="hero-content">
-      <h1 class="hero-title">Motor Listrik Pintar Tanpa Cas!</h1>
+    <div class="hero-content-dashboard">
+      <h1 class="hero-title-dashboard">Motor Listrik Pintar<br>Tanpa Cas!</h1>
     </div>
 
-    <div class="hero-actions">
-      <p class="hero-subtitle">Smoot Motor Gunung Sindur didukung <strong>1500+</strong> titik penukaran Baterai</p>
+    <div class="hero-actions-dashboard">
+      <p class="hero-subtitle-dashboard">Smoot Motor Gunung Sindur didukung <strong>1500+</strong> titik penukaran Baterai</p>
       <div class="btn-group">
         <a href= <?= "http://localhost/smootgunungsindur/storesmootgunungsindur/produk.php"?> class="btn-global btn-outline-dark">Pesan Sekarang</a>
       </div>

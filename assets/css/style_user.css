@@ -481,7 +481,7 @@ a {
 .hero-section {
   position: relative;
   width: 100%;
-  min-height: 110vh;
+  min-height: 120vh;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -519,11 +519,12 @@ a {
 }
 
 /* Bagian Atas: Hanya untuk Logo */
-.hero-content {
+.hero-content-dashboard {
   position: relative;
   z-index: 2;
   width: 100%;
   padding: 0 1.5rem;
+  margin: -30px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -540,8 +541,8 @@ a {
   display: block;
 }
 
-.hero-title {
-  font-size: 2.1rem;
+.hero-title-dashboard{
+  font-size: 3.2rem;
   font-weight: 700;
   color: #3c70f4;
   line-height: 1.1;
@@ -549,8 +550,18 @@ a {
   margin-bottom: 0;
 }
 
+.hero-overlay-dashboard {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.1) 50%, rgba(0, 0, 0, 0.6) 100%);
+    z-index: 1;
+}
+
 /* Bagian Bawah: Menampung Judul, Subtitle, dan Tombol */
-.hero-actions {
+.hero-actions-dashboard {
   position: relative;
   z-index: 2;
   display: flex;
@@ -570,7 +581,7 @@ a {
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); /* Supaya teks jelas terlihat */
 }
 
-.hero-subtitle,
+.hero-subtitle-dashboard,
 .section-banner-subtitle {
   font-size: 1rem;
   font-weight: 500;
@@ -3330,7 +3341,7 @@ body.login-page {
    ========================================== */
 .hero-sm001-bg {
   position: relative;
-  min-height: calc(100vh - 80px);
+  min-height: calc(150vh - 80px);
   background: url("../img/bg/Bg\ smartbike.jpeg") center center / cover
     no-repeat;
   display: flex;
@@ -3356,27 +3367,36 @@ body.login-page {
   z-index: 1;
 }
 
-.hero-content,
-.hero-actions {
+.hero-content-sm001 {
+  --logo-size: 355px; /* Ubah ukuran logo di sini */
   position: relative;
   z-index: 2;
   text-align: center;
+  width: 100%;
 }
 
-.banner-logo {
-  max-width: 220px;
+.logo-sm001 {
+  width: var(--logo-size);
+  max-width: 100%;
   height: auto;
+  display: inline-block;
   filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.3));
 }
 
-.section-banner-title {
-  color: #ffffff;
-  font-size: 2.5rem;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  margin-top: 20px;
-  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+.hero-actions-sm001 {
+  --title-size: 25px; /* Ubah ukuran judul di sini */
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  width: 100%;
+}
+
+.section-banner-title-sm001 {
+  margin: 0;
+  font-size: var(--title-size);
+  line-height: 1.2;
+  font-weight: 500;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.3));
 }
 
 .sm001-specs-bar {
@@ -3407,6 +3427,7 @@ body.login-page {
   font-size: 1.8rem;
   font-weight: 700;
   margin: 0 0 4px 0;
+  color: #06b2d5;
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
 }
 
@@ -3722,8 +3743,8 @@ body.login-page {
 .sm001-spec-header {
   display: flex;
   align-items: stretch;
-  gap: 16px;
-  margin: 0px 0px 72px 70px;
+  gap: 12px;
+  margin: 0px 0px 16px 0px;
 }
 
 .sm001-header-text {
@@ -3751,35 +3772,57 @@ body.login-page {
 
 /* GRIDS SPESIFIKASI DENGAN PEMBERSIHAN BORDER/LINE */
 .sm001-spec-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 23px 30px;
-  margin: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  width: 100%;
+  margin: 10px;
+  box-sizing: border-box;
 }
 
 .sm001-spec-item {
-  /* Memastikan tidak ada garis/border tersembunyi yang muncul */
-  border: none !important;
-  outline: none !important;
-  box-shadow: none !important;
-  background: transparent;
+  flex: 1 1 calc(50% - 8px);
+  box-sizing: border-box;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  padding: 16px 20px;
+  transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
 }
 
-.sm001-spec-grid .sm001-spec-item h4 {
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: #ffffff;
-  margin: 0 0 4px 70px;
-  border: none;
+.sm001-spec-item:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.35);
+  background-color: rgba(255, 255, 255, 0.1);
 }
 
-.sm001-spec-grid .sm001-spec-item p {
-  font-size: 0.85rem;
+.sm001-spec-item h4 {
+  margin: 0 0 6px;
+  font-size: 13px;
   font-weight: 400;
-  color: rgba(255, 255, 255, 0.75);
-  margin: 0 0 4px 70px;
+  color: rgba(255, 255, 255, 0.68);
+  line-height: 1.35;
+}
+
+.sm001-spec-item p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.3px;
   line-height: 1.4;
-  border: none;
+}
+
+@media (max-width: 640px) {
+  .sm001-spec-grid {
+    gap: 12px;
+    margin: 10px 0;
+  }
+
+  .sm001-spec-item {
+    flex: 1 1 100%;
+    padding: 14px 16px;
+  }
 }
 
 /* KOLOM KANAN (GAMBAR MOTOR) */
@@ -3787,8 +3830,8 @@ body.login-page {
   display: flex;
   justify-content: center; /* Memposisikan gambar di tengah kolom kanan */
   align-items: flex-end; /* Menurunkan posisi gambar ke dasar container */
-  width: 100%;
-  height: 100%;
+  width: 130%;
+  height: 115%;
   padding-top: 105px; /* Mendorong gambar sedikit turun dari atas */
   box-sizing: border-box;
 }
@@ -3925,38 +3968,66 @@ body.login-page {
   transform: translate(-50%, -50%); /* Kunci posisi tepat di tengah */
   filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.5));
 }
+.sm001-app-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
 .sm001-app-title {
+  margin: 0 0 14px 0;
   font-size: 2rem;
   font-weight: 700;
   line-height: 1.2;
-  margin: 0 0 15px 0;
   color: #ffffff;
 }
 
 .sm001-app-desc {
+  margin: 0 0 20px 0;
   font-size: 0.9rem;
+  line-height: 1.55;
   color: rgba(255, 255, 255, 0.85);
-  margin-bottom: 20px;
-  line-height: 1.5;
 }
 
 .sm001-app-features {
+  margin: 0 0 28px 0;
   padding-left: 20px;
-  margin: 0 0 30px 0;
   color: rgba(255, 255, 255, 0.9);
 }
 
 .sm001-app-features li {
-  font-size: 0.85rem;
   margin-bottom: 8px;
-  line-height: 1.4;
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+.sm001-app-features li:last-child {
+  margin-bottom: 0;
+}
+
+.sm001-app-store {
+  display: inline-block;
+  margin: 0;
+}
+
+.sm001-app-store a {
+  display: inline-block;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.sm001-app-store a:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
 }
 
 .sm001-app-store .google-play-badge {
+  display: block;
   height: 45px;
   width: auto;
   object-fit: contain;
 }
+
 /* ==========================================
    RESPONSIF MOBILE & TABLET (MAX-WIDTH: 992PX)
    ========================================== */
@@ -4090,6 +4161,7 @@ body.login-page {
   font-size: 1.8rem;
   font-weight: 700;
   margin: 0 0 4px 0;
+  color: #06b2d5;
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
 }
 

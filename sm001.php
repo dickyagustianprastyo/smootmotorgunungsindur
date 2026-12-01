@@ -11,15 +11,15 @@ $link_wa  = "https://wa.me/{$wa_admin}?text={$pesan_wa}";
 <main class="sm001-page">
 
   <!-- 1. HERO SECTION -->
-  <section class="hero-section hero-sm001-bg">
+  <section class="hero-sm001-bg">
     <div class="hero-overlay"></div>
     
-    <div class="hero-content">
-      <img src="<?= $base_url; ?>assets/img/icons/logo smartbike.png" alt="Logo Smartbike SM001" class="banner-logo">
+    <div class="hero-content-sm001">
+      <img src="<?= $base_url; ?>assets/img/icons/logo smartbike.png" alt="Logo Smartbike SM001" class="logo-sm001">
     </div>
 
-    <div class="hero-actions">
-      <h1 class="section-banner-title">SM001</h1>
+    <div class="hero-actions-sm001">
+      <h1 class="section-banner-title-sm001">SM001</h1>
     </div>
 
     <div class="sm001-specs-bar">
@@ -134,14 +134,14 @@ $link_wa  = "https://wa.me/{$wa_admin}?text={$pesan_wa}";
           <div class="sm001-card-header">
             <span class="sm001-line-vertical"></span>
             <div class="sm001-card-titles">
-              <h2>Eksterior & Desain Retro</h2>
-              <small>Klasik, Bergaya, dan Ramah Lingkungan</small>
+              <h2>Eksterior & Fitur Pintar</h2>
+              <small>Didesain Untuk Tampil Kekinian</small>
             </div>
           </div>
         </div>
         <div class="sm001-eksterior-right">
           <p class="sm001-main-p">
-            Smoot Zuzu mengusung gaya klasik-modern yang memadukan estetika retro dengan efisiensi teknologi kendaraan listrik masa depan.
+            SmartBike adalah sepeda listrik pintar yang menggabungkan desain modern dengan teknologi yang mudah digunakan. Berbagai fitur dapat diakses melalui aplikasi untuk memberikan pengalaman berkendara yang lebih praktis. Dengan desain yang menyerupai motor listrik, SmartBike tampil lebih kokoh, nyaman, dan berbeda dari sepeda listrik pada umumnya.
           </p>
           <a href="<?= $link_wa; ?>" target="_blank" rel="noopener noreferrer" class="btn-global btn-dark">
             Pesan Sekarang
@@ -151,7 +151,7 @@ $link_wa  = "https://wa.me/{$wa_admin}?text={$pesan_wa}";
     </div>
   </section>
 
-    <!-- 4. SPESIFIKASI MOTOR (NATIVE LAYOUT) -->
+    <!-- 3. SPESIFIKASI MOTOR (NATIVE LAYOUT) -->
     <section class="sm001-spec-section">
       <div class="sm001-spec-container">
         
@@ -220,9 +220,7 @@ $link_wa  = "https://wa.me/{$wa_admin}?text={$pesan_wa}";
           Buku Pedoman
         </a>
       </div>
-
         </div>
-
         <!-- KOLOM KANAN: GAMBAR MOTOR -->
         <div class="sm001-spec-right">
           <img src="<?= $base_url; ?>assets/img/products/smartbike/sm001/SM001 SILVER DEPAN.png" alt="Smoot Smartbike SM001" class="sm001-motor-img">
@@ -230,7 +228,11 @@ $link_wa  = "https://wa.me/{$wa_admin}?text={$pesan_wa}";
 
       </div>
     </section>
-
+    <!-- 4. CHARGING -->
+    <div class="sm001-img-block">
+        <img src="<?= $base_url; ?>assets/img/products/smartbike/sm001/Charging sm001.png" alt="Pre-Order Smartbike SM001">
+      </a>
+    </div>
 <!-- 5. TERHUBUNG DENGAN APLIKASI (NATIVE LAYOUT) -->
     <section class="sm001-app-section">
       <div class="sm001-app-container">
@@ -248,8 +250,7 @@ $link_wa  = "https://wa.me/{$wa_admin}?text={$pesan_wa}";
 
         <!-- KOLOM KANAN: DESKRIPSI & FITUR -->
         <div class="sm001-app-right">
-          <h2 class="sm001-app-title">Terhubung dengan<br>Aplikasi</h2>
-          
+          <h2 class="sm001-app-title">Terhubung dengan Aplikasi</h2>
           <p class="sm001-app-desc">
             Dibuat dengan fitur khusus untuk pengendara sepeda listrik, berikut adalah fitur yang tersedia dalam aplikasi Smartbike:
           </p>

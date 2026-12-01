@@ -1,7 +1,4 @@
 <?php
-error_reporting(E_ALL);
-ini_set('display_errors', 1);
-
 require_once "../inc/config.php";
 
 // 1. VALIDASI ID

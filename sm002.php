@@ -15,7 +15,7 @@ $link_wa  = "https://wa.me/{$wa_admin}?text={$pesan_wa}";
     <div class="hero-overlay"></div>
     
     <div class="hero-content">
-      <img src="<?= $base_url; ?>assets/img/icons/logo smartbike.png" alt="Logo Smartbike SM002" class="banner-logo">
+      <img src="<?= $base_url; ?>assets/img/icons/logo smartbike.png" alt="Logo Smartbike SM002" class="banner-logo-sm002">
     </div>
 
     <div class="hero-actions">
@@ -134,14 +134,14 @@ $link_wa  = "https://wa.me/{$wa_admin}?text={$pesan_wa}";
           <div class="sm002-card-header">
             <span class="sm002-line-vertical"></span>
             <div class="sm002-card-titles">
-              <h2>Eksterior & Desain Retro</h2>
-              <small>Klasik, Bergaya, dan Ramah Lingkungan</small>
+              <h2>Eksterior & Fitur Pintar</h2>
+              <small>Didesain Untuk Tampil Kekinian</small>
             </div>
           </div>
         </div>
         <div class="sm002-eksterior-right">
           <p class="sm002-main-p">
-            Smoot Zuzu mengusung gaya klasik-modern yang memadukan estetika retro dengan efisiensi teknologi kendaraan listrik masa depan.
+            SmartBike adalah sepeda listrik pintar yang menggabungkan desain modern dengan teknologi yang mudah digunakan. Berbagai fitur dapat diakses melalui aplikasi untuk memberikan pengalaman berkendara yang lebih praktis. Dengan desain yang menyerupai motor listrik, SmartBike tampil lebih kokoh, nyaman, dan berbeda dari sepeda listrik pada umumnya.
           </p>
           <a href="<?= $link_wa; ?>" target="_blank" rel="noopener noreferrer" class="btn-global btn-dark"">
             Pesan Sekarang
